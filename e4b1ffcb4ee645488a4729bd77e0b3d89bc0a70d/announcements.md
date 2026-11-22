@@ -34,7 +34,7 @@ nofollow: true
                         
                             <div>
 <p>ANNOUNCEMENTS - THE CHURCH IN CANBERRA<br>
-15 NOVEMBER&nbsp;2026&nbsp;</p>
+22 NOVEMBER&nbsp;2026&nbsp;</p>
 </div>
 
                         </td>
@@ -58,36 +58,43 @@ nofollow: true
                         
                         <td>
                         
-                            <p>1. SMALL GROUP MEETINGS THIS WEEK</p>
+                            <p>1. LOVE FEAST (FOLLOWED BY COORDINATION MEETING)</p>
+
+<blockquote>
+<p>Date: Today<br>
+<br>
+All saints are welcome to join the love feast. Let's take this opportunity to cherish one another while enjoying mutual fellowship. The love feast will be followed by the monthly coordination meeting for those who wish to join.</p>
+</blockquote>
+
+<p>2. SMALL GROUP MEETINGS THIS WEEK</p>
 
 <blockquote>
 <p>English speaking - Friday 7pm&nbsp;<br>
 <br>
-Northside: Matt &amp; Dorina's Place (Belconnen)&nbsp;<br>
-Southside: Zi &amp; April H's&nbsp;Place (Phillip)</p>
+Northside: Lawson House<br>
+Southside: Lyons House</p>
 
 <p>Chinese speaking - Wednesday 6:30 pm</p>
 
-<p>Venue: Ming and Nadia's place (Palmerston)</p>
-
-<p>Topic:&nbsp;Brothers of Christ as the Firstborn Son of God</p>
+<p>Venue: Ming and Nadia's place (Palmerston)<br>
+Topic: Vessels of Mercy unto Honor and Glory, Grains of Wheat, and Branches of the Vine</p>
 </blockquote>
 
-<p>2. HOLY WORD FOR MORNING REVIVAL (HWMR)&nbsp;</p>
+<p>3. HOLY WORD FOR MORNING REVIVAL (HWMR)&nbsp;</p>
 
 <blockquote>
 <p>Commencing Monday<br>
 HWMR Title: The Believers<br>
-Week 6&nbsp;Title:&nbsp;Brothers of Christ as the Firstborn Son of God</p>
+Week 7&nbsp;Title: Vessels of Mercy unto Honor and Glory, Grains of heat, and Branches of the Vine</p>
 </blockquote>
 
-<p>3. LIFE STUDY PURSUIT</p>
+<p>4. LIFE STUDY PURSUIT</p>
 
 <blockquote>
 <div>Life Study of Exodus messages 12&nbsp;and 13</div>
 </blockquote>
 
-<p>4. CHERRY PICKING&nbsp;</p>
+<p>5. CHERRY PICKING&nbsp;</p>
 
 <blockquote>
 <div>Date: 5 December 2026<br>
@@ -97,7 +104,7 @@ Address:<a href="https://www.bing.com/ck/a?!&amp;&amp;p=8511201c24ac57314b636d23
 We'll gather for a picnic- style lunch near the lake at noon. Saints are warmly encouraged to bring a dish to share with everyone.</div>
 </blockquote>
 
-<p>5. Life-Study of the Bible (Hardbound, 2nd Edition) 40% off | Australian Pre-Purchase Programme&nbsp;</p>
+<p>6. Life-Study of the Bible (Hardbound, 2nd Edition) 40% off | Australian Pre-Purchase Programme&nbsp;</p>
 
 <blockquote>
 <div>Dear Saints,<br>
@@ -428,7 +435,7 @@ Passcode:&nbsp;Eph4:16</p>
             </td>
         </tr>
     </tbody>
-</table><div class="pt-6 pb-6"><em>Previous announcements</em><br /><a href="https://mailchi.mp/churchincanberra.org/announcement-13906966" target="_blank">Announcement 08/11/2026</a><br /><a href="https://mailchi.mp/churchincanberra.org/announcement-13906833" target="_blank">Announcement 01/11/2026</a><br /><a href="https://mailchi.mp/churchincanberra.org/announcement-13906691" target="_blank">Announcement 25/10/2026</a></div>
+</table><div class="pt-6 pb-6"><em>Previous announcements</em><br /><a href="https://mailchi.mp/churchincanberra.org/announcement-13907109" target="_blank">Announcement 15/11/2026</a><br /><a href="https://mailchi.mp/churchincanberra.org/announcement-13906966" target="_blank">Announcement 08/11/2026</a><br /><a href="https://mailchi.mp/churchincanberra.org/announcement-13906833" target="_blank">Announcement 01/11/2026</a></div>
 <!-- ANNOUNCEMENT:END -->
 
 <div class="container pt-6 pb-6 pb-md-10">
