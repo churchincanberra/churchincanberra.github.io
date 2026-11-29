@@ -34,7 +34,7 @@ nofollow: true
                         
                             <div>
 <p>ANNOUNCEMENTS - THE CHURCH IN CANBERRA<br>
-22 NOVEMBER&nbsp;2026&nbsp;</p>
+29&nbsp;NOVEMBER&nbsp;2026&nbsp;</p>
 </div>
 
                         </td>
@@ -58,43 +58,35 @@ nofollow: true
                         
                         <td>
                         
-                            <p>1. LOVE FEAST (FOLLOWED BY COORDINATION MEETING)</p>
+                            <p>1. SMALL GROUP MEETINGS THIS WEEK</p>
 
 <blockquote>
-<p>Date: Today<br>
+<p>English speaking - Friday 7 pm&nbsp;<br>
 <br>
-All saints are welcome to join the love feast. Let's take this opportunity to cherish one another while enjoying mutual fellowship. The love feast will be followed by the monthly coordination meeting for those who wish to join.</p>
-</blockquote>
-
-<p>2. SMALL GROUP MEETINGS THIS WEEK</p>
-
-<blockquote>
-<p>English speaking - Friday 7pm&nbsp;<br>
-<br>
-Northside: Lawson House<br>
-Southside: Lyons House</p>
+Northside &amp; Southside: Combined meeting at Lyons House</p>
 
 <p>Chinese speaking - Wednesday 6:30 pm</p>
 
 <p>Venue: Ming and Nadia's place (Palmerston)<br>
-Topic: Vessels of Mercy unto Honor and Glory, Grains of Wheat, and Branches of the Vine</p>
+<br>
+Topic: Knowing and Experiencing the All-Inclusive Christ in Matthew</p>
 </blockquote>
 
-<p>3. HOLY WORD FOR MORNING REVIVAL (HWMR)&nbsp;</p>
+<p>2. HOLY WORD FOR MORNING REVIVAL (HWMR)&nbsp;</p>
 
 <blockquote>
 <p>Commencing Monday<br>
 HWMR Title: The Believers<br>
-Week 7&nbsp;Title: Vessels of Mercy unto Honor and Glory, Grains of heat, and Branches of the Vine</p>
+Week 8&nbsp;Title:&nbsp;Knowing and Experiencing the All-Inclusive Christ in Matthew</p>
 </blockquote>
 
-<p>4. LIFE STUDY PURSUIT</p>
+<p>3. LIFE STUDY PURSUIT</p>
 
 <blockquote>
-<div>Life Study of Exodus messages 12&nbsp;and 13</div>
+<div>Life Study of Exodus message 14</div>
 </blockquote>
 
-<p>5. CHERRY PICKING&nbsp;</p>
+<p>4. CHERRY PICKING&nbsp;</p>
 
 <blockquote>
 <div>Date: 5 December 2026<br>
@@ -104,7 +96,7 @@ Address:<a href="https://www.bing.com/ck/a?!&amp;&amp;p=8511201c24ac57314b636d23
 We'll gather for a picnic- style lunch near the lake at noon. Saints are warmly encouraged to bring a dish to share with everyone.</div>
 </blockquote>
 
-<p>6. Life-Study of the Bible (Hardbound, 2nd Edition) 40% off | Australian Pre-Purchase Programme&nbsp;</p>
+<p>5. Life-Study of the Bible (Hardbound, 2nd Edition) 40% off | Australian Pre-Purchase Programme&nbsp;</p>
 
 <blockquote>
 <div>Dear Saints,<br>
@@ -346,8 +338,8 @@ Saturday 8:45&nbsp;pm using the church in Canberra regular zoom meeting.<br>
 <p>C. COORDINATION MEETING&nbsp;</p>
 
 <blockquote>
-<p>Next Meeting: 22&nbsp;November 2026<br>
-Future Dates: <a href="https://mcusercontent.com/12a6ecea8fbc1ad37a233cac1/files/e09253d7-f0db-033f-6e0a-2f8fadd387dc/Schedule_of_Coordination_Meeting.01.pdf" target="_blank">click here</a><br>
+<p>Next Meeting: TBA<br>
+Future Dates: TBA<br>
 <br>
 This&nbsp;meeting&nbsp;is open to saints serving (or endeavouring to serve) and is predominantly a time to enjoy the Lord so that we may be built up together in our service. There will be Zoom available for those who cannot join physically.</p>
 </blockquote>
@@ -355,7 +347,7 @@ This&nbsp;meeting&nbsp;is open to saints serving (or endeavouring to serve) and 
 <p>D. BIMONTHLY CLEANING SCHEDULE</p>
 
 <blockquote>
-<div>Please&nbsp;<a href="https://mcusercontent.com/12a6ecea8fbc1ad37a233cac1/files/6ee5286c-a9c7-6008-c902-97cc7b026913/Bimonthly_Cleaning_Schedule.xlsx" target="_blank">Click here</a></div>
+<div>Please&nbsp;<a href="https://mcusercontent.com/12a6ecea8fbc1ad37a233cac1/files/9acb2cb9-6ef6-8c18-70e8-20b899aef1e1/Bimonthly_Cleaning_Schedule.pdf" target="_blank">Click here</a></div>
 </blockquote>
 
 <p>E. CALENDAR FROM THE CHURCH IN SYDNEY</p>
@@ -435,7 +427,7 @@ Passcode:&nbsp;Eph4:16</p>
             </td>
         </tr>
     </tbody>
-</table><div class="pt-6 pb-6"><em>Previous announcements</em><br /><a href="https://mailchi.mp/churchincanberra.org/announcement-13907109" target="_blank">Announcement 15/11/2026</a><br /><a href="https://mailchi.mp/churchincanberra.org/announcement-13906966" target="_blank">Announcement 08/11/2026</a><br /><a href="https://mailchi.mp/churchincanberra.org/announcement-13906833" target="_blank">Announcement 01/11/2026</a></div>
+</table><div class="pt-6 pb-6"><em>Previous announcements</em><br /><a href="https://mailchi.mp/churchincanberra.org/announcement-13907243" target="_blank">Announcement 22/11/2026</a><br /><a href="https://mailchi.mp/churchincanberra.org/announcement-13907109" target="_blank">Announcement 15/11/2026</a><br /><a href="https://mailchi.mp/churchincanberra.org/announcement-13906966" target="_blank">Announcement 08/11/2026</a></div>
 <!-- ANNOUNCEMENT:END -->
 
 <div class="container pt-6 pb-6 pb-md-10">
