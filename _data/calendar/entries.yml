@@ -593,6 +593,20 @@
   singular: true
   date: '2026-11-22'
   location: '26 Stokes St, Griffith, Canberra, ACT 2603'
+- id: loc20261205
+  name: Church Outing Cherry Picking
+  description: 'Start 10:30 AM'
+  category: Local
+  singular: true
+  date: '2026-12-05'
+  location: 'Young, NSW'
+- id: loc20261206
+  name: Annual General Meeting
+  description: '12:15 PM - 12:45 PM'
+  category: Local
+  singular: true
+  date: '2026-12-06'
+  location: '26 Stokes St, Griffith, Canberra, ACT 2603'
 - id: loc20261212
   name: Hall Cleaning Working Bees
   description: '10:30 AM - 12:00 PM'
