@@ -593,12 +593,12 @@
   singular: true
   date: '2026-11-22'
   location: '26 Stokes St, Griffith, Canberra, ACT 2603'
-- id: loc20261213
+- id: loc20261212
   name: Hall Cleaning Working Bees
   description: '10:30 AM - 12:00 PM'
   category: Local
   singular: true
-  date: '2026-12-13'
+  date: '2026-12-12'
   location: '26 Stokes St, Griffith, Canberra, ACT 2603'
 - id: nat20260328
   name: Biannual Perfecting Training
