@@ -34,7 +34,7 @@ nofollow: true
                         
                             <div>
 <p>ANNOUNCEMENTS - THE CHURCH IN CANBERRA<br>
-29&nbsp;NOVEMBER&nbsp;2026&nbsp;</p>
+6 DECEMBER&nbsp;2026&nbsp;</p>
 </div>
 
                         </td>
@@ -63,13 +63,14 @@ nofollow: true
 <blockquote>
 <p>English speaking - Friday 7 pm&nbsp;<br>
 <br>
-Northside &amp; Southside: Combined meeting at Lyons House</p>
+Northside: Lawson House<br>
+Southside: Bro Zi and Sis April Huang's place (Phillip)</p>
 
 <p>Chinese speaking - Wednesday 6:30 pm</p>
 
-<p>Venue: Ming and Nadia's place (Palmerston)<br>
+<p>Venue: Bro Victor and Sis Bing's place (Lyons)<br>
 <br>
-Topic: Knowing and Experiencing the All-Inclusive Christ in Matthew</p>
+Topic:&nbsp;Pillars and Luminaries</p>
 </blockquote>
 
 <p>2. HOLY WORD FOR MORNING REVIVAL (HWMR)&nbsp;</p>
@@ -77,26 +78,16 @@ Topic: Knowing and Experiencing the All-Inclusive Christ in Matthew</p>
 <blockquote>
 <p>Commencing Monday<br>
 HWMR Title: The Believers<br>
-Week 8&nbsp;Title:&nbsp;Knowing and Experiencing the All-Inclusive Christ in Matthew</p>
+Week 9&nbsp;Title:&nbsp;Pillars and Luminaries</p>
 </blockquote>
 
 <p>3. LIFE STUDY PURSUIT</p>
 
 <blockquote>
-<div>Life Study of Exodus message 14</div>
+<div>Life Study of Exodus message 16 -17</div>
 </blockquote>
 
-<p>4. CHERRY PICKING&nbsp;</p>
-
-<blockquote>
-<div>Date: 5 December 2026<br>
-Time: 10:30 am<br>
-Location:&nbsp;Allambie Orchard<br>
-Address:<a href="https://www.bing.com/ck/a?!&amp;&amp;p=8511201c24ac57314b636d2348335e95662da2e868db61a1a173f5a6d5187c22JmltdHM9MTc5MjEwODgwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=36b94bc4-287e-6742-23e2-5d6a2935668c&amp;u=a1L21hcHM_Jm1lcGk9MH5-RW1iZWRkZWR-QWRkcmVzc19MaW5rJnR5PTE4JnE9QWxsYW1iaWUlMjBPcmNoYXJkJnNzPXlwaWQuWU4xRDE0NjA3RkY1RTQ5RUQxJnBwb2lzPS0zNC40MDY4MTA3NjA0OTgwNV8xNDguMjQ5NDA0OTA3MjI2NTZfQWxsYW1iaWUlMjBPcmNoYXJkX1lOMUQxNDYwN0ZGNUU0OUVEMX4mY3A9LTM0LjQwNjgxMX4xNDguMjQ5NDA1JnY9MiZzVj0xJkZPUk09TVBTUlBM" target="_blank"> 3725 Olympic Hwy, Wombat NSW 2587&nbsp;&nbsp;</a><br>
-We'll gather for a picnic- style lunch near the lake at noon. Saints are warmly encouraged to bring a dish to share with everyone.</div>
-</blockquote>
-
-<p>5. Life-Study of the Bible (Hardbound, 2nd Edition) 40% off | Australian Pre-Purchase Programme&nbsp;</p>
+<p>4. Life-Study of the Bible (Hardbound, 2nd Edition) 40% off | Australian Pre-Purchase Programme&nbsp;</p>
 
 <blockquote>
 <div>Dear Saints,<br>
@@ -239,17 +230,7 @@ Registration deadline: 26th October&nbsp;2026&nbsp;&nbsp;</p>
                             <p><u>INTERNATIONAL ANNOUNCEMENTS</u>&nbsp;<br>
 &nbsp;</p>
 
-<p>1. INTERNATIONAL THANKSGIVING BLENDING CONFERENCE 2026 - DENVER, COLOROADO</p>
-
-<blockquote>
-<p>Dates: 26 - 29&nbsp;November&nbsp;2026<br>
-Venue: Gaylord Rockies Resort and Convention Center Denver, Colorado<br>
-Details: <a href="https://mcusercontent.com/12a6ecea8fbc1ad37a233cac1/files/e33c5a0e-4f7b-4182-34e5-39157186a379/2026_International_Thanksgiving_Blending_Conference_Information_to_churches_English.pdf" target="_blank">Click here</a><br>
-Simplified Chinese: <a href="https://mcusercontent.com/12a6ecea8fbc1ad37a233cac1/files/b6cb5090-c7ee-c802-f003-6b88f3824e23/2026_International_Thanksgiving_Blending_Conference_Information_to_churches_Simplified_Chinese_1_.pdf" target="_blank">Click here</a><br>
-Traditional Chinese: <a href="https://mcusercontent.com/12a6ecea8fbc1ad37a233cac1/files/42faad69-075f-03dd-fd5b-a6393e52f054/2026_International_Thanksgiving_Blending_Conference_Information_to_churches_Traditional_Chinese_1_.pdf" target="_blank">Click here</a></p>
-</blockquote>
-
-<p>2. INTERNATIONAL CHINESE SPEAKING CONFERENCE 2027- TAIPEI, TAIWAN</p>
+<p>1. INTERNATIONAL CHINESE SPEAKING CONFERENCE 2027- TAIPEI, TAIWAN</p>
 
 <blockquote>
 <p>Dates: 20-21 February 2027<br>
@@ -259,7 +240,7 @@ Simplified Chinese: <a href="https://mcusercontent.com/12a6ecea8fbc1ad37a233cac1
 Traditional Chinese: <a href="https://mcusercontent.com/12a6ecea8fbc1ad37a233cac1/files/c0963058-fe14-c86e-d0af-f1acda21e47b/2026_International_Thanksgiving_Blending_Conference_Information_to_churches_Traditional_Chinese.pdf" target="_blank">Click here</a></p>
 </blockquote>
 
-<p>3. NZ SUMMER SCHOOL OF TRUTH 2026</p>
+<p>2. NZ SUMMER SCHOOL OF TRUTH 2026</p>
 
 <blockquote>
 <p>Dates: 27 Dec 2026 - 03 Jan 2027<br>
@@ -268,7 +249,7 @@ Details: <a href="https://mcusercontent.com/12a6ecea8fbc1ad37a233cac1/files/b538
 Registration Deadline: 26 November 2026</p>
 </blockquote>
 
-<p>4. GOSPEL EVENT&nbsp;IN US</p>
+<p>3. GOSPEL EVENT&nbsp;IN US</p>
 
 <blockquote>
 <p>Details: <a href="https://www.tsuf.us/burden" target="_blank">Click here</a></p>
@@ -427,7 +408,7 @@ Passcode:&nbsp;Eph4:16</p>
             </td>
         </tr>
     </tbody>
-</table><div class="pt-6 pb-6"><em>Previous announcements</em><br /><a href="https://mailchi.mp/churchincanberra.org/announcement-13907243" target="_blank">Announcement 22/11/2026</a><br /><a href="https://mailchi.mp/churchincanberra.org/announcement-13907109" target="_blank">Announcement 15/11/2026</a><br /><a href="https://mailchi.mp/churchincanberra.org/announcement-13906966" target="_blank">Announcement 08/11/2026</a></div>
+</table><div class="pt-6 pb-6"><em>Previous announcements</em><br /><a href="https://mailchi.mp/churchincanberra.org/announcement-13907417" target="_blank">Announcement 29/11/2026</a><br /><a href="https://mailchi.mp/churchincanberra.org/announcement-13907243" target="_blank">Announcement 22/11/2026</a><br /><a href="https://mailchi.mp/churchincanberra.org/announcement-13907109" target="_blank">Announcement 15/11/2026</a></div>
 <!-- ANNOUNCEMENT:END -->
 
 <div class="container pt-6 pb-6 pb-md-10">
